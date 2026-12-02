@@ -110,7 +110,7 @@ $\color{#d6ab92}{\text{I am the real slasher(≡0∇0≡)}}$
 
 _______
 
-infp sp479 
+infp sp479 4w5
 
 hi my fav ships are floodcoins (guide flood escape x chance forsaken), toughluck and slasher1337!!!
 
