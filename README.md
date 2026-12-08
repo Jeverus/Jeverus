@@ -102,7 +102,7 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 
 </p>
 <div align="center"><details close="">
-  <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#818181}{\text{about me!}}$ </summary>  Call me Davie or vivi!! i love to c+h with others and I love when people do it with me, whisper to interact cuz I may not check public a lot, im pretty lonely most of the time so I really appreciate when people come up to me! and if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles❤️
+  <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#818181}{\text{about me!}}$ </summary>  Call me Davie or vivi!! i love to c+h with others and I love when people do it with me, whisper to interact, if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles❤️
 
 _______
 
@@ -112,19 +112,9 @@ hi my fav ships are floodcoins (guide flood escape x chance forsaken), toughluck
 
 i would lovee to have more oomfss to be with !! feel free to interact
 
-I am offtab like 99% of the time so i may not see interactions alot, so whisper to me pls!
-
-I promise I'm a really really cool person, just ignore my awkwardness and me randomly going silent because i dont know how to talk to people, i kind of lost my ability to speak with people properly and interact with others so yeah..
-
-I'm not a great convo starter or talking in general, I'm mostly quiet 99% of the time and like to do my own things in slience, but I dont mind speaking about stuff with others.
+I promise I'm a really really cool person, just ignore my awkwardness and me randomly going silent because i dont know how to talk to people.
 
 I accept friend request and don't care if you send me even if we barely know each other!!!
-
-im sixteenn my birthday is may4th !! so cool lala may the fourth be with you #starwarsday
-
-<p align="center">
-  <img src="https://files.catbox.moe/57qku2.jpg" alt="slasher me" width="300">
-</p>
    </details>
 </div>
  <p align="center"
