@@ -87,15 +87,15 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
   </table>
 </div>
 
-![](https://files.catbox.moe/tu9444.jpg)
+<p align="center">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-ff6a-gradientmap.pro.png" alt="slasher me" width="600">
+</p>
 <p align="center">
   <img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1472_20261108214108__fliter--dark-green-sepia__channel--all__mode--color-dodge__fliter--sepia__channel--all__mode--soft-light.png" alt="slasher me" width="450">
 </p>
 <p align="center">
 $\color{#d6ab92}{\text{art by chimichangasyay on tt}}$
 </p> 
-
-![](https://files.catbox.moe/tu9444.jpg)
 
 <div align="center">
 
@@ -140,7 +140,7 @@ im sixteenn my birthday is may4th !! so cool lala may the fourth be with you #st
 
 </div>
 <p align="center">
-  <img src="https://files.catbox.moe/5u3h1r.jpg" alt="slasher1337" width="300">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-6280-gradientmap.pro.png" width="600">
 </p>
 
    </details>
