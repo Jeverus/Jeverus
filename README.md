@@ -101,7 +101,7 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 
 </p>
 <div align="center"><details close="">
-  <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#AB833A}{\text{about me!}}$ </summary>  Call me Davie or vivi!! i love to c+h with others and I love when people do it with me, whisper to interact, if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles❤️
+  <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#AB833A}{\text{ABOUT ME}}$ </summary>  Call me Davie or vivi!! i love to c+h with others and I love when people do it with me, whisper to interact, if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles❤️
 
 _______
 
