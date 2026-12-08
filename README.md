@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-ff6a-gradientmap.pro.png" alt="slasher me" width="600">
+</p>
 </p>
 <div align="center"><details close="">
   <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#825435}{\text{my titles!!!!!!}}$ </summary>
@@ -87,9 +90,6 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
   </table>
 </div>
 
-<p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-ff6a-gradientmap.pro.png" alt="slasher me" width="600">
-</p>
 <p align="center">
   <img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1472_20261108214108__fliter--dark-green-sepia__channel--all__mode--color-dodge__fliter--sepia__channel--all__mode--soft-light.png" alt="slasher me" width="450">
 </p>
