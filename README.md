@@ -91,20 +91,11 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 </div>
 
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1472_20261108214108__fliter--dark-green-sepia__channel--all__mode--color-dodge__fliter--sepia__channel--all__mode--soft-light.png" alt="slasher me" width="450">
-</p>
-<p align="center">
-$\color{#d6ab92}{\text{art by chimichangasyay on tt}}$
-</p> 
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-1411-gradientmap.pro.png" alt="slasher me" width="450">
 
 <div align="center">
 
   ![](https://komarev.com/ghpvc/?username=jeverus&color=604A31&label=The_Bacon_Empire&extraCount=15754&)
-
-
-<p align="center">
-$\color{#d6ab92}{\text{I am the real slasher(≡0∇0≡)}}$
-</p> 
 
 <p align="center">
   <img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_34962114934317.gif" alt=" me" width="140">
