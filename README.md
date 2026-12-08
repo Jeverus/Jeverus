@@ -98,9 +98,7 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
   ![](https://komarev.com/ghpvc/?username=jeverus&color=604A31&label=The_Bacon_Empire&extraCount=15754&)
 
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_34962114934317.gif" alt=" me" width="140">
-    <img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_34968322315304.gif" alt="me" width="140">
-</p>
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-33d0-gradientmap.pro.png" alt=" me" width="120">
 
 </p>
 <div align="center"><details close="">
