@@ -91,7 +91,7 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 </div>
 
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-1411-gradientmap.pro.png" alt="slasher me" width="450">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-1411-gradientmap.pro.png" alt="slasher me" width="650">
 
 <div align="center">
 
