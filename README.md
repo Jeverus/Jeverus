@@ -108,7 +108,7 @@ _______
 
 infp sp479 4w5
 
-hi my fav ships are floodcoins (guide flood escape x chance forsaken), toughluck and slasher1337!!!
+hi my fav ships are Slasher1337, floodcoins (guide flood escape x chance forsaken), icecrowns( itrapped x crazyblox) and toughluck !!
 
 i would lovee to have more oomfss to be with !! feel free to interact
 
