@@ -3,7 +3,7 @@
 </p>
 </p>
 <div align="center"><details close="">
-  <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#825435}{\text{my titles!!!!!!}}$ </summary>
+  <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#AB833A}{\text{MY TITLE}}$ </summary>
    
   <table>
     <tr>
