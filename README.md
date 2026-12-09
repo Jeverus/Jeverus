@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-ff6a-gradientmap.pro.png" alt="slasher me" width="600">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-ba24-gradientmap.pro.png" alt="slasher me" width="600">
 </p>
 </p>
 <div align="center"><details close="">
