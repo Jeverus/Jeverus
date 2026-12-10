@@ -11,7 +11,7 @@
         <br>
   <div align="center">
 
-  $\color{#825455}{\text{Thank you, most nominations in here are just me
+  $\color{#825455}{\text{Thank you, nominations here are js me
   as Slasher}}$
 
 <a href="https://github.com/pt-hall-of-media"> @pt-hall-of-media 
