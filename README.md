@@ -87,8 +87,6 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
   <a href="https://github.com/juminotown"> @juminotown
  </a>: $\color{#d6ab92}{\text{pts slasher}}$
    </p>
-   
-    </p>
 <a href="https://github.com/marvelous-pt"> @marvelous-pt </a>: $\color{#825435}{\text{ponytowns slasher<3}}$
 </p>
    </p>
