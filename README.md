@@ -11,7 +11,7 @@
         <br>
   <div align="center">
 
-  $\color{#825455}{\text{Thank you all!!}}$
+  $\color{#825455}{\text{Thank you, most nominations in here are just me as Slasher}}$
 
 <a href="https://github.com/pt-hall-of-media"> @pt-hall-of-media 
 </p>
@@ -81,11 +81,15 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 </p>
 </p>
   <a href="https://github.com/Bunny-town"> @Bunny-town
- </a>: $\color{#ffbead}{\text{pts slasher}}$
+ </a>: $\color{#ffbead}{\text{slasher}}$
      </p>
   <a href="https://github.com/juminotown"> @juminotown
  </a>: $\color{#d6ab92}{\text{pts slasher}}$
    </p>
+   
+    </p>
+<a href="https://github.com/marvelous-pt"> @marvelous-pt </a>: $\color{#825435}{\text{ponytowns slasher<3}}$
+</p>
    </p>
   </table>
 </div>
