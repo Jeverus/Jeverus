@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-ba24-gradientmap.pro.png" alt="slasher me" width="600">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-dc16-gradientmap.pro.png" alt="slasher me" width="600">
 </p>
 </p>
 <div align="center"><details close="">
@@ -97,7 +97,7 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 
   ![](https://komarev.com/ghpvc/?username=jeverus&color=9A5A18&label=The_Bacon_Empire&extraCount=15754&)
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1516_20261208214100.png" alt="slasher me" width="550">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-3ed3-gradientmap.pro.png" alt="slasher me" width="550">
 
 <p align="center">
   <img src="https://file.garden/aiRQbQoBARDpXD-M/image-6fe3-gradientmap.pro.png" alt=" me" width="230">
