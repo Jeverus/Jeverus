@@ -100,7 +100,7 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
   <img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1516_20261208214100.png" alt="slasher me" width="550">
 
 <p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-d9c4-gradientmap.pro.png" alt=" me" width="130">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-6fe3-gradientmap.pro.png" alt=" me" width="130">
 
 </p>
 <div align="center"><details close="">
