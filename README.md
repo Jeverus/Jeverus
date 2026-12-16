@@ -99,9 +99,6 @@ $\color{#ffbead}{\text{ (Slasher VS Guest 1337 LMS) }}$ $\color{#ffbead}{\text{a
 <p align="center">
   <img src="https://file.garden/aiRQbQoBARDpXD-M/image-3ed3-gradientmap.pro.png" alt="slasher me" width="550">
 
-<p align="center">
-  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-6fe3-gradientmap.pro.png" alt=" me" width="230">
-
 </p>
 <div align="center"><details close="">
   <summary> <g-emoji class="g-emoji" alias="spades">🔪</g-emoji> $\color{#AB833A}{\text{ABOUT ME}}$ </summary>  Call me Davie or vivi!! i love to c+h with others and I love when people do it with me, whisper to interact, if I'm already c+h with someone, still feel free to come up and cuddle with me too , i love cuddle piles❤️
@@ -119,8 +116,10 @@ I promise I'm a really really cool person, just ignore my awkwardness and me ran
 I accept friend request and don't care if you send me even if we barely know each other!!!
    </details>
 </div>
+<p align="center">
+  <img src="https://file.garden/aiRQbQoBARDpXD-M/image-6fe3-gradientmap.pro.png" alt=" me" width="230">
  <p align="center"
-         
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31rtt5scft2pon6p5plygfjvw6zi&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=4a4f21)](https://github.com/kittinan/spotify-github-profile)
 
 </div>
